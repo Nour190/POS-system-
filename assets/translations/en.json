@@ -1,0 +1,43 @@
+{
+  "app": {
+    "title": "Shelf POS",
+    "welcome": "Welcome, {name}!"
+  },
+  "buttons": {
+    "save": "Save",
+    "cancel": "Cancel",
+    "login": "Login",
+    "logout": "Logout",
+    "next": "Next",
+    "previous": "Previous",
+    "signIn": "Sign-In"
+  },
+  "auth": {
+    "chooseUser": "Choose User",
+    "login_title": "Welcome Back",
+    "register_title": "Create Account",
+    "email": "Email Address",
+    "password": "Password",
+    "remember_me": "Remember me",
+    "forgot_password": "Forgot password?",
+    "no_account": "Don't have an account? Sign up",
+    "have_account": "Already have an account? Sign in",
+    "chooseAccount": "Choose an account to Sign-In",
+    "enterPinInstruction": "Enter your 6-digit password number",
+    "signIn": "Sign-In",
+    "invalidPin": "Invalid PIN. Please try again.",
+    "pinSuccess": "PIN verified successfully!"
+  },
+  "errors": {
+    "network": "Network error. Please check your connection.",
+    "server": "Server error. Please try again later.",
+    "unknown": "An unknown error occurred.",
+    "validation": "Please check your input and try again."
+  },
+  "orders": {
+    "title": "Orders",
+    "new_order": "New Order",
+    "history": "Order History",
+    "empty_message": "No orders yet"
+  }
+}
